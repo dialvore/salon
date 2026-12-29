@@ -81,7 +81,7 @@
 
   // --- Lightbox ---
   const lb = $("#lightbox"), lbImg = $("img", lb);
-  $$(".grid__item").forEach(b => b.addEventListener("click", () => {
+  $$(".grid__item, .facility").forEach(b => b.addEventListener("click", () => {
     lbImg.src = b.dataset.full; lb.hidden = false; document.body.style.overflow = "hidden";
   }));
   const closeLb = () => { lb.hidden = true; document.body.style.overflow = ""; };

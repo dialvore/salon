@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=3">
+  <link rel="stylesheet" href="css/styles.css?v=4">
 </head>
 <body>
 
@@ -94,6 +94,24 @@
         <button class="film__sound" id="filmSound" aria-label="Activar sonido" aria-pressed="false" hidden><i></i></button>
       </div>
       <p class="film__cap reveal">Un recorrido por nuestras instalaciones</p>
+      <div class="facilities">
+        <h3 class="facilities__title reveal">Nuestras instalaciones</h3>
+        <!-- Para agregar más espacios (p. ej. el exterior), duplica un <button> y cambia la foto y el texto -->
+        <div class="facilities__grid">
+          <button class="facility reveal" data-full="assets/img/galeria/panoramica.jpg">
+            <img src="assets/img/galeria/panoramica.jpg" alt="Salón principal amplio con cortinas de gasa" loading="lazy">
+            <span><b>Salón principal</b>Amplio, luminoso y listo para tu estilo.</span>
+          </button>
+          <button class="facility reveal" data-full="assets/img/galeria/cocina.jpg">
+            <img src="assets/img/galeria/cocina.jpg" alt="Cocina amplia con platillos servidos" loading="lazy">
+            <span><b>Cocina amplia</b>Espacio propio para preparar los platillos de tu evento.</span>
+          </button>
+          <button class="facility reveal" data-full="assets/img/galeria/cocina-2.jpg">
+            <img src="assets/img/galeria/cocina-2.jpg" alt="Mesa de la cocina con platos listos para servir" loading="lazy">
+            <span><b>Platillos para tus invitados</b>Montaje cuidado para cada servicio.</span>
+          </button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -119,9 +137,6 @@
         </article>
         <article class="card reveal" style="--img:url(../assets/img/galeria/corporativo-1.jpg);--pos:40% 50%">
           <div class="card__txt"><span>05</span><h3>Eventos corporativos</h3><p>Reuniones, cenas y celebraciones de empresa con atención impecable.</p></div>
-        </article>
-        <article class="card reveal" style="--img:url(../assets/img/galeria/cocina.jpg);--pos:50% 50%">
-          <div class="card__txt"><span>06</span><h3>Banquetes</h3><p>Platillos preparados con cuidado para cada tipo de evento.</p></div>
         </article>
       </div>
     </div>
@@ -192,7 +207,7 @@
 
 <div class="lightbox" id="lightbox" hidden><button aria-label="Cerrar">×</button><img alt=""></div>
 
-<script src="js/config.js?v=3"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/config.js?v=4"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>
