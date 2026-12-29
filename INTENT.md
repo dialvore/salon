@@ -86,8 +86,12 @@ salon-de-eventos/
 - **Colores:** `#EAEAEA` (hueso), `#C5B5AE` (arena), `#6F7C86` (azul pizarra, color principal), `#CBD2D0` (niebla).
 - **Tipografías:** serif de alto contraste para títulos (Next Southerland Serif, de pago → se usa Cormorant Garamond) y Comfortaa Light para textos.
 - **Misión, visión y valores** (puntualidad, responsabilidad, hospitalidad, innovación): incluidos en la sección "Nosotros".
-- **Contacto del manual:** teléfonos 75905666 y 70741400 (el sitio usa por ahora solo +591 72732222), correo info.dialvore.bo@gmail.com, C. Barquisimeto Carabobo esq. Idelfonso Murguía y Av. Tadeo Haenke. Se asumió código de país 591 (Bolivia) y ciudad Cochabamba: confirmar.
+- **Contacto del manual:** teléfonos 75905666 y 70741400 (el sitio usa por ahora solo +591 72732222), correo dialvore@gmail.com, C. Barquisimeto Carabobo esq. Idelfonso Murguía y Av. Tadeo Haenke. Se asumió código de país 591 (Bolivia) y ciudad Cochabamba: confirmar.
 - Logos extraídos del PDF en `assets/img/brand/` (versión transparente en blanco; para fondos claros se necesita el archivo vectorial original).
 
 ## 8. Estructura actual
 `index.html`, `css/styles.css`, `js/main.js`, `js/config.js` (teléfonos, correo, dirección y redes), `assets/img/`, `assets/video/`, `docs/` (manual de marca).
+
+## 9. Actualización (media)
+- Fotos del salón en `assets/img/galeria/` (optimizadas desde `media/`, que queda fuera del repo) y video de presentación en `assets/video/presentacion.mp4` con póster.
+- Correo vigente: dialvore@gmail.com. Ubicación: ficha de Google Maps "DIALVORE eventos" (Cochabamba).

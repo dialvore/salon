@@ -8,13 +8,13 @@
   <meta name="theme-color" content="#6f7c86">
   <meta property="og:title" content="Di Alvore · Centro de Eventos">
   <meta property="og:description" content="Hospitalidad, armonía y una experiencia única para tu evento.">
-  <meta property="og:image" content="assets/img/salon-interior.jpg">
+  <meta property="og:image" content="assets/img/galeria/panoramica-2.jpg">
   <link rel="icon" href="assets/img/brand/favicon.png">
   <link rel="apple-touch-icon" href="assets/img/brand/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=2">
+  <link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body>
 
@@ -26,6 +26,7 @@
   <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
   <nav class="nav__menu" id="navMenu">
     <a href="#nosotros">Nosotros</a>
+    <a href="#presentacion">Video</a>
     <a href="#eventos">Eventos</a>
     <a href="#salon">El salón</a>
     <a href="#galeria">Galería</a>
@@ -37,9 +38,7 @@
   <!-- HERO -->
   <section class="hero" id="inicio">
     <div class="hero__media">
-      <!-- Para usar video: coloca assets/video/hero.mp4 y descomenta el <video> -->
-      <!-- <video autoplay muted loop playsinline poster="assets/img/salon-interior.jpg"><source src="assets/video/hero.mp4" type="video/mp4"></video> -->
-      <img src="assets/img/salon-interior.jpg" alt="Interior del salón Di Alvore con cortinas blancas y luz natural">
+      <img src="assets/img/galeria/panoramica-2.jpg" alt="Salón Di Alvore con cortinas blancas y mesas montadas para un evento">
     </div>
     <div class="hero__content">
       <img class="hero__logo" src="assets/img/brand/wordmark-blanco.png" alt="Di Alvore · Centro de Eventos" width="680" height="186">
@@ -80,6 +79,24 @@
     </div>
   </section>
 
+  <!-- PRESENTACIÓN (VIDEO) -->
+  <section class="section film" id="presentacion">
+    <div class="wrap">
+      <header class="section__head reveal">
+        <p class="eyebrow eyebrow--light">Presentación</p>
+        <h2>Conoce <em>Di Alvore</em></h2>
+      </header>
+      <div class="film__frame reveal">
+        <video id="film" muted loop playsinline preload="metadata" poster="assets/img/video-poster.jpg">
+          <source src="assets/video/presentacion.mp4" type="video/mp4">
+        </video>
+        <button class="film__play" id="filmPlay" aria-label="Reproducir video"><span></span></button>
+        <button class="film__sound" id="filmSound" aria-label="Activar sonido" aria-pressed="false" hidden><i></i></button>
+      </div>
+      <p class="film__cap reveal">Un recorrido por nuestras instalaciones</p>
+    </div>
+  </section>
+
   <!-- EVENTOS -->
   <section class="section events" id="eventos">
     <div class="wrap">
@@ -88,17 +105,23 @@
         <h2>Cada momento merece <em>un lugar especial</em></h2>
       </header>
       <div class="cards">
-        <article class="card reveal" style="--img:url(../assets/img/salon-interior.jpg);--pos:20% 60%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/mesa.jpg);--pos:50% 50%">
           <div class="card__txt"><span>01</span><h3>Bodas</h3><p>El día más importante, en un ambiente de elegancia y armonía.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/salon-interior.jpg);--pos:80% 30%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/fiesta.jpg);--pos:50% 60%">
           <div class="card__txt"><span>02</span><h3>XV Años</h3><p>Una noche inolvidable para celebrar el inicio de una nueva etapa.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/salon-interior.jpg);--pos:50% 90%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/mesa-dulce.jpg);--pos:50% 60%">
           <div class="card__txt"><span>03</span><h3>Bautizos</h3><p>Reuniones cálidas y familiares para momentos de bendición.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/salon-interior.jpg);--pos:10% 15%">
-          <div class="card__txt"><span>04</span><h3>Y mucho más</h3><p>Cumpleaños, graduaciones, aniversarios y eventos corporativos.</p></div>
+        <article class="card reveal" style="--img:url(../assets/img/galeria/graduacion.jpg);--pos:50% 30%">
+          <div class="card__txt"><span>04</span><h3>Graduaciones</h3><p>Celebra tus logros con un espacio a la altura del momento.</p></div>
+        </article>
+        <article class="card reveal" style="--img:url(../assets/img/galeria/corporativo-1.jpg);--pos:40% 50%">
+          <div class="card__txt"><span>05</span><h3>Eventos corporativos</h3><p>Reuniones, cenas y celebraciones de empresa con atención impecable.</p></div>
+        </article>
+        <article class="card reveal" style="--img:url(../assets/img/galeria/cocina.jpg);--pos:50% 50%">
+          <div class="card__txt"><span>06</span><h3>Banquetes</h3><p>Platillos preparados con cuidado para cada tipo de evento.</p></div>
         </article>
       </div>
     </div>
@@ -107,7 +130,7 @@
   <!-- SALÓN -->
   <section class="section venue" id="salon">
     <div class="wrap venue__grid">
-      <div class="venue__img reveal"><img src="assets/img/salon-interior.jpg" alt="Salón de eventos Di Alvore" loading="lazy"></div>
+      <div class="venue__img reveal"><img src="assets/img/galeria/mesas.jpg" alt="Salón Di Alvore con mesas redondas y sillas doradas" loading="lazy"></div>
       <div class="venue__txt reveal">
         <p class="eyebrow">El salón</p>
         <h2>Luz, amplitud<br>y <em>buen servicio</em></h2>
@@ -129,13 +152,15 @@
         <p class="eyebrow">Galería</p>
         <h2>Así se <em>vive</em> Di Alvore</h2>
       </header>
-      <!-- Reemplaza estas imágenes por tus fotos en assets/img/galeria/ -->
+      <!-- Agrega o reemplaza fotos en assets/img/galeria/ -->
       <div class="grid">
-        <button class="grid__item g1 reveal" data-full="assets/img/salon-interior.jpg"><img src="assets/img/salon-interior.jpg" alt="Salón Di Alvore" loading="lazy" style="object-position:30% 60%"></button>
-        <button class="grid__item g2 reveal" data-full="assets/img/salon-interior.jpg"><img src="assets/img/salon-interior.jpg" alt="Detalle del salón" loading="lazy" style="object-position:85% 20%"></button>
-        <button class="grid__item g3 reveal" data-full="assets/img/salon-interior.jpg"><img src="assets/img/salon-interior.jpg" alt="Ventanales y cortinas" loading="lazy" style="object-position:40% 55%"></button>
-        <button class="grid__item g4 reveal" data-full="assets/img/salon-interior.jpg"><img src="assets/img/salon-interior.jpg" alt="Piso y luz natural" loading="lazy" style="object-position:70% 95%"></button>
-        <button class="grid__item g5 reveal" data-full="assets/img/salon-interior.jpg"><img src="assets/img/salon-interior.jpg" alt="Techo del salón" loading="lazy" style="object-position:60% 5%"></button>
+        <button class="grid__item g1 reveal" data-full="assets/img/galeria/mesas.jpg" aria-label="Ampliar: Mesas redondas con sillas doradas"><img src="assets/img/galeria/mesas.jpg" alt="Mesas redondas con sillas doradas" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item g2 reveal" data-full="assets/img/galeria/panoramica-2.jpg" aria-label="Ampliar: Salón en evento"><img src="assets/img/galeria/panoramica-2.jpg" alt="Salón en evento" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item g3 reveal" data-full="assets/img/galeria/mesa-dulce.jpg" aria-label="Ampliar: Mesa de postres"><img src="assets/img/galeria/mesa-dulce.jpg" alt="Mesa de postres" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item g4 reveal" data-full="assets/img/galeria/fiesta.jpg" aria-label="Ampliar: Fiesta con iluminación de colores"><img src="assets/img/galeria/fiesta.jpg" alt="Fiesta con iluminación de colores" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item g5 reveal" data-full="assets/img/galeria/graduacion.jpg" aria-label="Ampliar: Celebración de graduación"><img src="assets/img/galeria/graduacion.jpg" alt="Celebración de graduación" loading="lazy" style="object-position:50% 30%"></button>
+        <button class="grid__item g6 reveal" data-full="assets/img/galeria/cocina-2.jpg" aria-label="Ampliar: Platillos listos para servir"><img src="assets/img/galeria/cocina-2.jpg" alt="Platillos listos para servir" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item g7 reveal" data-full="assets/img/galeria/corporativo-2.jpg" aria-label="Ampliar: Evento corporativo"><img src="assets/img/galeria/corporativo-2.jpg" alt="Evento corporativo" loading="lazy" style="object-position:50% 50%"></button>
       </div>
     </div>
   </section>
@@ -167,7 +192,7 @@
 
 <div class="lightbox" id="lightbox" hidden><button aria-label="Cerrar">×</button><img alt=""></div>
 
-<script src="js/config.js?v=2"></script>
-<script src="js/main.js?v=2"></script>
+<script src="js/config.js?v=3"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

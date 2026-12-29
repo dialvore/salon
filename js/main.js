@@ -17,7 +17,7 @@
   $$("[data-mail]").forEach(a => (a.href = `mailto:${S.correo}?subject=${encodeURIComponent("Cotización de evento")}`));
   $$("[data-mail-label]").forEach(e => (e.textContent = S.correo));
   $$("[data-addr]").forEach(e => (e.textContent = `${S.direccion}${S.ciudad ? ", " + S.ciudad : ""}`));
-  $$("[data-map]").forEach(a => (a.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${S.direccion}, ${S.ciudad}`)));
+  $$("[data-map]").forEach(a => (a.href = S.mapa || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${S.direccion}, ${S.ciudad}`)));
   const social = $("#social");
   Object.entries(S.redes).forEach(([k, url]) => {
     if (!url) return;
@@ -49,6 +49,35 @@
     el.style.transitionDelay = `${(i % 4) * 90}ms`;
     io ? io.observe(el) : el.classList.add("is-in");
   });
+
+  // --- Video de presentación ---
+  const film = $("#film");
+  if (film) {
+    const play = $("#filmPlay"), snd = $("#filmSound");
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const sync = () => {
+      play.classList.toggle("is-hidden", !film.paused);
+      snd.hidden = film.paused;
+    };
+    film.addEventListener("play", sync); film.addEventListener("pause", sync);
+    const toggle = () => (film.paused ? film.play().catch(() => {}) : film.pause());
+    play.addEventListener("click", () => { film.muted = false; snd.setAttribute("aria-pressed", "true"); toggle(); });
+    film.addEventListener("click", toggle);
+    snd.addEventListener("click", () => {
+      film.muted = !film.muted;
+      snd.setAttribute("aria-pressed", String(!film.muted));
+      snd.setAttribute("aria-label", film.muted ? "Activar sonido" : "Silenciar");
+    });
+    // Reproduce en silencio al entrar en pantalla y pausa al salir
+    if (!calm && "IntersectionObserver" in window) {
+      let manual = false;
+      film.addEventListener("pause", () => { if (document.visibilityState === "visible" && film.dataset.auto !== "1") manual = true; });
+      new IntersectionObserver(([e]) => {
+        if (e.isIntersecting && !manual) { film.dataset.auto = "0"; film.play().catch(() => {}); }
+        else if (!e.isIntersecting && !film.paused) { film.dataset.auto = "1"; film.pause(); }
+      }, { threshold: 0.5 }).observe(film);
+    }
+  }
 
   // --- Lightbox ---
   const lb = $("#lightbox"), lbImg = $("img", lb);
