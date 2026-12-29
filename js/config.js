@@ -5,7 +5,7 @@ window.SITE = {
   nombre: "Di Alvore · Centro de Eventos",
   // Teléfonos de WhatsApp: código de país (591 = Bolivia) + número, sin "+" ni espacios
   telefonos: [
-    { etiqueta: "+591 72732222", wa: "59172732222" },
+    { etiqueta: "727 32222", wa: "59172732222" },
   ],
   correo: "info.dialvore.bo@gmail.com",
   mensajeWhatsApp: "Hola, me gustaría cotizar un evento en Di Alvore Centro de Eventos.",
