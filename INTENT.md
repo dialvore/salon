@@ -86,7 +86,7 @@ salon-de-eventos/
 - **Colores:** `#EAEAEA` (hueso), `#C5B5AE` (arena), `#6F7C86` (azul pizarra, color principal), `#CBD2D0` (niebla).
 - **Tipografías:** serif de alto contraste para títulos (Next Southerland Serif, de pago → se usa Cormorant Garamond) y Comfortaa Light para textos.
 - **Misión, visión y valores** (puntualidad, responsabilidad, hospitalidad, innovación): incluidos en la sección "Nosotros".
-- **Contacto del manual:** teléfonos 75905666 y 70741400, correo info.dialvore.bo@gmail.com, C. Barquisimeto Carabobo esq. Idelfonso Murguía y Av. Tadeo Haenke. Se asumió código de país 591 (Bolivia) y ciudad Cochabamba: confirmar.
+- **Contacto del manual:** teléfonos 75905666 y 70741400 (el sitio usa por ahora solo +591 72732222), correo info.dialvore.bo@gmail.com, C. Barquisimeto Carabobo esq. Idelfonso Murguía y Av. Tadeo Haenke. Se asumió código de país 591 (Bolivia) y ciudad Cochabamba: confirmar.
 - Logos extraídos del PDF en `assets/img/brand/` (versión transparente en blanco; para fondos claros se necesita el archivo vectorial original).
 
 ## 8. Estructura actual
