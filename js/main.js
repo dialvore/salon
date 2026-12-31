@@ -61,8 +61,8 @@
       audio.volume = 0;
       audio.play().then(() => {
         fade = setInterval(() => {            // entrada suave del volumen
-          audio.volume = Math.min(0.7, audio.volume + 0.05);
-          if (audio.volume >= 0.7) clearInterval(fade);
+          audio.volume = Math.min(1, audio.volume + 0.04);   // el nivel real va en el propio mp3
+          if (audio.volume >= 1) clearInterval(fade);
         }, 100);
       }).catch(() => {});
     };
