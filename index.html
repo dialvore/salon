@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=4">
+  <link rel="stylesheet" href="css/styles.css?v=5">
 </head>
 <body>
 
@@ -38,7 +38,7 @@
   <!-- HERO -->
   <section class="hero" id="inicio">
     <div class="hero__media">
-      <img src="assets/img/galeria/panoramica-2.jpg" alt="Salón Di Alvore con cortinas blancas y mesas montadas para un evento">
+      <img src="assets/img/galeria/panoramica-2.jpg" alt="Salón Di Alvore amplio y luminoso durante un evento">
     </div>
     <div class="hero__content">
       <img class="hero__logo" src="assets/img/brand/wordmark-blanco.png" alt="Di Alvore · Centro de Eventos" width="680" height="186">
@@ -91,19 +91,18 @@
           <source src="assets/video/presentacion.mp4" type="video/mp4">
         </video>
         <button class="film__play" id="filmPlay" aria-label="Reproducir video"><span></span></button>
-        <button class="film__sound" id="filmSound" aria-label="Activar sonido" aria-pressed="false" hidden><i></i></button>
       </div>
       <p class="film__cap reveal">Un recorrido por nuestras instalaciones</p>
       <div class="facilities">
         <h3 class="facilities__title reveal">Nuestras instalaciones</h3>
         <!-- Para agregar más espacios (p. ej. el exterior), duplica un <button> y cambia la foto y el texto -->
         <div class="facilities__grid">
-          <button class="facility reveal" data-full="assets/img/galeria/panoramica.jpg">
-            <img src="assets/img/galeria/panoramica.jpg" alt="Salón principal amplio con cortinas de gasa" loading="lazy">
+          <button class="facility reveal" data-full="assets/img/galeria/panoramica-1.jpg">
+            <img src="assets/img/galeria/panoramica-1.jpg" alt="Salón principal amplio y despejado" loading="lazy">
             <span><b>Salón principal</b>Amplio, luminoso y listo para tu estilo.</span>
           </button>
-          <button class="facility reveal" data-full="assets/img/galeria/cocina.jpg">
-            <img src="assets/img/galeria/cocina.jpg" alt="Cocina amplia con platillos servidos" loading="lazy">
+          <button class="facility reveal" data-full="assets/img/galeria/cocina-4.jpg">
+            <img src="assets/img/galeria/cocina-4.jpg" alt="Cocina amplia con el equipo preparando platillos" loading="lazy">
             <span><b>Cocina amplia</b>Espacio propio para preparar los platillos de tu evento.</span>
           </button>
           <button class="facility reveal" data-full="assets/img/galeria/cocina-2.jpg">
@@ -123,20 +122,23 @@
         <h2>Cada momento merece <em>un lugar especial</em></h2>
       </header>
       <div class="cards">
-        <article class="card reveal" style="--img:url(../assets/img/galeria/mesa.jpg);--pos:50% 50%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/matrimonio-1.jpg);--pos:50% 50%">
           <div class="card__txt"><span>01</span><h3>Bodas</h3><p>El día más importante, en un ambiente de elegancia y armonía.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/galeria/fiesta.jpg);--pos:50% 60%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/15-anos.jpg);--pos:50% 50%">
           <div class="card__txt"><span>02</span><h3>XV Años</h3><p>Una noche inolvidable para celebrar el inicio de una nueva etapa.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/galeria/mesa-dulce.jpg);--pos:50% 60%">
+        <article class="card reveal" style="--img:url(../assets/img/galeria/bautizo-1.jpg);--pos:50% 40%">
           <div class="card__txt"><span>03</span><h3>Bautizos</h3><p>Reuniones cálidas y familiares para momentos de bendición.</p></div>
         </article>
         <article class="card reveal" style="--img:url(../assets/img/galeria/graduacion.jpg);--pos:50% 30%">
           <div class="card__txt"><span>04</span><h3>Graduaciones</h3><p>Celebra tus logros con un espacio a la altura del momento.</p></div>
         </article>
-        <article class="card reveal" style="--img:url(../assets/img/galeria/corporativo-1.jpg);--pos:40% 50%">
-          <div class="card__txt"><span>05</span><h3>Eventos corporativos</h3><p>Reuniones, cenas y celebraciones de empresa con atención impecable.</p></div>
+        <article class="card reveal" style="--img:url(../assets/img/galeria/infantil-1.jpg);--pos:50% 50%">
+          <div class="card__txt"><span>05</span><h3>Fiestas infantiles</h3><p>Espacio para que los pequeños jueguen y la familia celebre.</p></div>
+        </article>
+        <article class="card reveal" style="--img:url(../assets/img/galeria/corporativo.jpg);--pos:50% 50%">
+          <div class="card__txt"><span>06</span><h3>Eventos corporativos</h3><p>Reuniones, cenas y celebraciones de empresa con atención impecable.</p></div>
         </article>
       </div>
     </div>
@@ -149,7 +151,7 @@
       <div class="venue__txt reveal">
         <p class="eyebrow">El salón</p>
         <h2>Luz, amplitud<br>y <em>buen servicio</em></h2>
-        <p>Espacios amplios y luminosos con cortinas de gasa y grandes ventanales, pensados para adaptarse al estilo de tu celebración.</p>
+        <p>Espacios amplios y luminosos con grandes ventanales, pensados para adaptarse al estilo de tu celebración.</p>
         <ul class="ticks">
           <li>Ambientes elegantes y versátiles</li>
           <li>Atención personalizada de principio a fin</li>
@@ -169,13 +171,22 @@
       </header>
       <!-- Agrega o reemplaza fotos en assets/img/galeria/ -->
       <div class="grid">
-        <button class="grid__item g1 reveal" data-full="assets/img/galeria/mesas.jpg" aria-label="Ampliar: Mesas redondas con sillas doradas"><img src="assets/img/galeria/mesas.jpg" alt="Mesas redondas con sillas doradas" loading="lazy" style="object-position:50% 50%"></button>
-        <button class="grid__item g2 reveal" data-full="assets/img/galeria/panoramica-2.jpg" aria-label="Ampliar: Salón en evento"><img src="assets/img/galeria/panoramica-2.jpg" alt="Salón en evento" loading="lazy" style="object-position:50% 50%"></button>
-        <button class="grid__item g3 reveal" data-full="assets/img/galeria/mesa-dulce.jpg" aria-label="Ampliar: Mesa de postres"><img src="assets/img/galeria/mesa-dulce.jpg" alt="Mesa de postres" loading="lazy" style="object-position:50% 50%"></button>
-        <button class="grid__item g4 reveal" data-full="assets/img/galeria/fiesta.jpg" aria-label="Ampliar: Fiesta con iluminación de colores"><img src="assets/img/galeria/fiesta.jpg" alt="Fiesta con iluminación de colores" loading="lazy" style="object-position:50% 50%"></button>
-        <button class="grid__item g5 reveal" data-full="assets/img/galeria/graduacion.jpg" aria-label="Ampliar: Celebración de graduación"><img src="assets/img/galeria/graduacion.jpg" alt="Celebración de graduación" loading="lazy" style="object-position:50% 30%"></button>
-        <button class="grid__item g6 reveal" data-full="assets/img/galeria/cocina-2.jpg" aria-label="Ampliar: Platillos listos para servir"><img src="assets/img/galeria/cocina-2.jpg" alt="Platillos listos para servir" loading="lazy" style="object-position:50% 50%"></button>
-        <button class="grid__item g7 reveal" data-full="assets/img/galeria/corporativo-2.jpg" aria-label="Ampliar: Evento corporativo"><img src="assets/img/galeria/corporativo-2.jpg" alt="Evento corporativo" loading="lazy" style="object-position:50% 50%"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/mesas.jpg" aria-label="Ampliar: Mesas redondas con sillas doradas"><img src="assets/img/galeria/mesas.jpg" width="1600" height="1200" alt="Mesas redondas con sillas doradas" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/matrimonio-1.jpg" aria-label="Ampliar: Recepción de boda"><img src="assets/img/galeria/matrimonio-1.jpg" width="1152" height="864" alt="Recepción de boda" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/cocina-5.jpg" aria-label="Ampliar: Cocina preparando los platillos"><img src="assets/img/galeria/cocina-5.jpg" width="1200" height="1600" alt="Cocina preparando los platillos" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/15-anos.jpg" aria-label="Ampliar: Celebración de XV años"><img src="assets/img/galeria/15-anos.jpg" width="1152" height="864" alt="Celebración de XV años" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/mesa-dulce-3.jpg" aria-label="Ampliar: Mesa de postres"><img src="assets/img/galeria/mesa-dulce-3.jpg" width="1600" height="1200" alt="Mesa de postres" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/bautizo-2.jpg" aria-label="Ampliar: Bautizo con decoración de globos"><img src="assets/img/galeria/bautizo-2.jpg" width="1152" height="864" alt="Bautizo con decoración de globos" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/graduacion.jpg" aria-label="Ampliar: Celebración de graduación"><img src="assets/img/galeria/graduacion.jpg" width="864" height="1152" alt="Celebración de graduación" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/infantil-2.jpg" aria-label="Ampliar: Juegos infantiles al aire libre"><img src="assets/img/galeria/infantil-2.jpg" width="1000" height="1000" alt="Juegos infantiles al aire libre" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/fiesta.jpg" aria-label="Ampliar: Fiesta con iluminación de colores"><img src="assets/img/galeria/fiesta.jpg" width="1152" height="864" alt="Fiesta con iluminación de colores" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/cocina-3.jpg" aria-label="Ampliar: Platillos listos para servir"><img src="assets/img/galeria/cocina-3.jpg" width="960" height="1280" alt="Platillos listos para servir" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/mesa-dulce-2.jpg" aria-label="Ampliar: Mesa de entradas y bocaditos"><img src="assets/img/galeria/mesa-dulce-2.jpg" width="1152" height="864" alt="Mesa de entradas y bocaditos" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/bautizo-3.jpg" aria-label="Ampliar: Mesa redonda con sillas blancas"><img src="assets/img/galeria/bautizo-3.jpg" width="1152" height="864" alt="Mesa redonda con sillas blancas" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/infantil-3.jpg" aria-label="Ampliar: Fiesta infantil con inflables"><img src="assets/img/galeria/infantil-3.jpg" width="1000" height="1000" alt="Fiesta infantil con inflables" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/mesa.jpg" aria-label="Ampliar: Mesa con decoración en vino y dorado"><img src="assets/img/galeria/mesa.jpg" width="1600" height="1200" alt="Mesa con decoración en vino y dorado" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/corporativo.jpg" aria-label="Ampliar: Evento corporativo"><img src="assets/img/galeria/corporativo.jpg" width="1493" height="672" alt="Evento corporativo" loading="lazy"></button>
+        <button class="grid__item reveal" data-full="assets/img/galeria/cocina-1.jpg" aria-label="Ampliar: Platillos servidos"><img src="assets/img/galeria/cocina-1.jpg" width="1600" height="1200" alt="Platillos servidos" loading="lazy"></button>
       </div>
     </div>
   </section>
@@ -207,7 +218,7 @@
 
 <div class="lightbox" id="lightbox" hidden><button aria-label="Cerrar">×</button><img alt=""></div>
 
-<script src="js/config.js?v=4"></script>
-<script src="js/main.js?v=4"></script>
+<script src="js/config.js?v=5"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>

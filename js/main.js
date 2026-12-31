@@ -53,21 +53,15 @@
   // --- Video de presentación ---
   const film = $("#film");
   if (film) {
-    const play = $("#filmPlay"), snd = $("#filmSound");
+    const play = $("#filmPlay");
     const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const sync = () => {
       play.classList.toggle("is-hidden", !film.paused);
-      snd.hidden = film.paused;
     };
     film.addEventListener("play", sync); film.addEventListener("pause", sync);
     const toggle = () => (film.paused ? film.play().catch(() => {}) : film.pause());
-    play.addEventListener("click", () => { film.muted = false; snd.setAttribute("aria-pressed", "true"); toggle(); });
+    play.addEventListener("click", toggle);
     film.addEventListener("click", toggle);
-    snd.addEventListener("click", () => {
-      film.muted = !film.muted;
-      snd.setAttribute("aria-pressed", String(!film.muted));
-      snd.setAttribute("aria-label", film.muted ? "Activar sonido" : "Silenciar");
-    });
     // Reproduce en silencio al entrar en pantalla y pausa al salir
     if (!calm && "IntersectionObserver" in window) {
       let manual = false;
