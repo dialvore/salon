@@ -50,27 +50,34 @@
     io ? io.observe(el) : el.classList.add("is-in");
   });
 
-  // --- Video de presentación ---
+  // --- Video de presentación (con música al dar play) ---
   const film = $("#film");
   if (film) {
-    const play = $("#filmPlay");
-    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const sync = () => {
-      play.classList.toggle("is-hidden", !film.paused);
+    const play = $("#filmPlay"), audio = $("#filmAudio");
+    let autoPaused = false, inView = false, fade;
+    const startMusic = () => {
+      if (!audio) return;
+      clearInterval(fade);
+      audio.volume = 0;
+      audio.play().then(() => {
+        fade = setInterval(() => {            // entrada suave del volumen
+          audio.volume = Math.min(0.7, audio.volume + 0.05);
+          if (audio.volume >= 0.7) clearInterval(fade);
+        }, 100);
+      }).catch(() => {});
     };
-    film.addEventListener("play", sync); film.addEventListener("pause", sync);
-    const toggle = () => (film.paused ? film.play().catch(() => {}) : film.pause());
+    film.addEventListener("play", () => { play.classList.add("is-hidden"); startMusic(); });
+    film.addEventListener("pause", () => { play.classList.remove("is-hidden"); if (audio) { clearInterval(fade); audio.pause(); } });
+    const toggle = () => { autoPaused = false; film.paused ? film.play().catch(() => {}) : film.pause(); };
     play.addEventListener("click", toggle);
     film.addEventListener("click", toggle);
-    // Reproduce en silencio al entrar en pantalla y pausa al salir
-    if (!calm && "IntersectionObserver" in window) {
-      let manual = false;
-      film.addEventListener("pause", () => { if (document.visibilityState === "visible" && film.dataset.auto !== "1") manual = true; });
-      new IntersectionObserver(([e]) => {
-        if (e.isIntersecting && !manual) { film.dataset.auto = "0"; film.play().catch(() => {}); }
-        else if (!e.isIntersecting && !film.paused) { film.dataset.auto = "1"; film.pause(); }
-      }, { threshold: 0.5 }).observe(film);
+    // Pausa al salir de pantalla o de la pestaña, y reanuda si no fue el usuario quien pausó
+    const away = () => { if (!film.paused) { autoPaused = true; film.pause(); } };
+    const back = () => { if (autoPaused && inView && document.visibilityState === "visible") { autoPaused = false; film.play().catch(() => {}); } };
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(([e]) => { inView = e.isIntersecting; inView ? back() : away(); }, { threshold: 0.4 }).observe(film);
     }
+    document.addEventListener("visibilitychange", () => (document.visibilityState === "hidden" ? away() : back()));
   }
 
   // --- Lightbox ---
